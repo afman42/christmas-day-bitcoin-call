@@ -16,8 +16,14 @@ For 25 December 2026, my single price call is $48,000, with a $42,000–$54,000 
 """
 
 
+import os
+
+
 def main() -> None:
     print(OUTLOOK, end="")
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(OUTLOOK)
 
 
 if __name__ == "__main__":
